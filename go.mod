@@ -3,7 +3,7 @@ module github.com/terraform-linters/tflint-ruleset-observeinc
 go 1.26.10
 
 require (
-	github.com/hashicorp/hcl/v2 v2.25.0
+	github.com/hashicorp/hcl/v2 v2.26.0
 	github.com/terraform-linters/tflint-plugin-sdk v0.22.0
 )
 
